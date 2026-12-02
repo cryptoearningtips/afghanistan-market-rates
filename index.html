@@ -14,6 +14,16 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="د بازار نرخونه" />
     <title>د افغانستان د بازار نرخونه — صرافي، ډیجیټل کرنسي، سره زر او تېل</title>
+    <meta name="description" content="د افغانستان د بازار ورځني کره نرخونه: د سرای شهزاده او ښارونو صرافي، ډیجیټل کرنسي، د کابل د سرو زرو اتحادیې نرخونه په قیراط، سپین زر او تېل — هره شمېره له خپلې سرچینې، نېټې او د تایید له حالت سره." />
+    <link rel="canonical" href="https://cryptoearningtips.github.io/afghanistan-market-rates/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Afghanistan Market Rates" />
+    <meta property="og:title" content="د افغانستان د بازار نرخونه — صرافي، ډیجیټل کرنسي، سره زر او تېل" />
+    <meta property="og:description" content="د سرای شهزاده صرافي، ډیجیټل کرنسي، سره زر او تېل — ورځني کره نرخونه له سرچینې او نېټې سره." />
+    <meta property="og:url" content="https://cryptoearningtips.github.io/afghanistan-market-rates/" />
+    <meta property="og:locale" content="ps_AF" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Afghanistan Market Rates — د افغانستان د بازار نرخونه","url":"https://cryptoearningtips.github.io/afghanistan-market-rates/","inLanguage":"ps","description":"Daily verified Afghan market rates: Sarai Shahzada sarafi, digital currency, Kabul gold union prices by karat, silver and fuel — every figure with its source, date and verification status."}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet" />
@@ -203,6 +213,31 @@
       /* ---------- offline note ---------- */
       .offlinenote{ display:none; margin-top:12px; background:var(--goldsoft); border:1px solid var(--gold2); border-radius:10px; padding:7px 14px; font-size:.88rem; font-weight:700; max-width:640px; }
       .offlinenote.show{ display:block; }
+      /* ---------- phases 1-12 additions ---------- */
+      .dashgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:14px 0 4px; }
+      .dashcard{ background:var(--card,#fff); border:1px solid var(--line,#e3e0d5); border-radius:12px; padding:10px 12px; }
+      .dashcard .dn{ font-weight:800; font-size:.92rem; }
+      .dashcard .dv{ font-size:1.25rem; font-weight:900; margin:2px 0; }
+      .dashcard .ds{ font-size:.74rem; color:var(--muted,#777); line-height:1.5; }
+      .chgup{ color:#15803d; font-weight:800; } .chgdn{ color:#b91c1c; font-weight:800; } .chgno{ color:var(--muted,#777); font-weight:700; }
+      .statuspanel{ border:1px solid var(--line,#e3e0d5); border-radius:12px; padding:12px 14px; margin:12px 0; background:var(--card,#fff); }
+      .statuspanel h3{ margin:0 0 8px; font-size:1rem; }
+      .strow{ display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; padding:5px 0; border-top:1px dashed var(--line,#e3e0d5); font-size:.88rem; }
+      .strow:first-of-type{ border-top:none; }
+      .chip{ display:inline-block; padding:1px 10px; border-radius:999px; font-size:.76rem; font-weight:800; border:1px solid transparent; white-space:nowrap; }
+      .chip.ok{ background:#e7f6ec; color:#166534; border-color:#86c79b; }
+      .chip.cross{ background:#e8f1fb; color:#1e4f8a; border-color:#93b8dd; }
+      .chip.stale{ background:#fdf3e0; color:#8a5a12; border-color:#e3c07f; }
+      .chip.none{ background:#f3f4f6; color:#4b5563; border-color:#c9ced6; }
+      .chip.conflict{ background:#fdecec; color:#8a1f1f; border-color:#e5a3a3; }
+      .calcgrid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; align-items:end; }
+      .calcgrid label{ font-weight:700; font-size:.88rem; display:block; margin-bottom:4px; }
+      .calcgrid input,.calcgrid select{ width:100%; padding:8px; border-radius:8px; border:1px solid var(--line,#ccc); font:inherit; }
+      .calcres{ font-size:1.15rem; font-weight:900; margin-top:10px; }
+      .histsearch{ width:100%; max-width:340px; padding:8px 12px; border-radius:8px; border:1px solid var(--line,#ccc); font:inherit; margin:8px 0; }
+      .chartbox{ border:1px solid var(--line,#e3e0d5); border-radius:12px; padding:12px; margin:12px 0; background:var(--card,#fff); }
+      .chartbox h3{ margin:0 0 6px; font-size:1rem; }
+      .chartbox svg{ width:100%; height:auto; display:block; }
     </style>
   </head>
   <body>
@@ -231,6 +266,7 @@
       <nav class="sections" aria-label="برخې">
         <ul>
           <li><button type="button" class="tabbtn active" data-page="sarafi">صرافي او ښارونه</button></li>
+          <li><button type="button" class="tabbtn" data-page="history">تاریخچه</button></li>
           <li><button type="button" class="tabbtn" data-page="crypto">ډیجیټل کرنسي</button></li>
           <li><button type="button" class="tabbtn" data-page="coins">د ډیجیټل کرنسیو معلومات</button></li>
           <li><button type="button" class="tabbtn" data-page="metals">سره زر او پیمانه</button></li>
@@ -242,6 +278,29 @@
         </ul>
       </nav>
 
+
+      <!-- ======= DASHBOARD (Phases 2-3) ======= -->
+      <section id="dashboard">
+        <div class="sec-head">
+          <h2>د بازار لنډیز — مهم شاخصونه</h2>
+          <span class="sub">هره شمېره له خپلې سرچینې او اصلي نېټې سره؛ بدلون یوازې د وروستي پخواني کره ثبت پر وړاندې</span>
+          <span class="lat">Market Dashboard</span>
+          <span class="tag upd"></span>
+        </div>
+        <div class="dashgrid">
+          <div class="dashcard"><div class="dn">ډالر (USD)</div><div class="dv num">67.55 افغانۍ</div><div class="ds">sarafi.af — ۲ دسمبر ۲۰۲۶<br><span class="chgdn">▼ 0.30</span> د ۱ دسمبر (67.85) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">یورو (EUR)</div><div class="dv num">73.60 افغانۍ</div><div class="ds">د سرای شهزاده جدول — ۲ دسمبر ۲۰۲۶<br><span class="chgno">بدلون: پخوانی هم‌سرچینه ثبت نشته</span></div></div>
+          <div class="dashcard"><div class="dn">کلدارې (1000 PKR)</div><div class="dv num">236.5 افغانۍ</div><div class="ds">د سرای شهزاده جدول — ۲ دسمبر ۲۰۲۶<br><span class="chgup">▲ 3.0</span> د ۲۶ نومبر (233.5) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">سره زر ۲۱ قیراط — کابل اتحادیه</div><div class="dv num">7,740 افغانۍ/ګرام</div><div class="ds">د کابل د سرو زرو اتحادیې پاڼه — ۱ دسمبر ۲۰۲۶<br><span class="chgdn">▼ 30</span> د ۳۰ نومبر پاڼې (7,770) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">سره زر — نړیوال سپاټ</div><div class="dv num">$3,601.05 / اونس</div><div class="ds">sarafi.af metals — ۲ دسمبر ۲۰۲۶ (فیډ 10:35)<br><span class="chgdn">▼ $23.76</span> د ۱ دسمبر ($3,624.81) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">بټکوین (BTC)</div><div class="dv num">$59,887</div><div class="ds">CoinGecko سنیپ‌شاټ — ۲ دسمبر ۲۰۲۶، ۱۰:۴۱<br><span class="chgdn">▼ 0.79%</span> د ۱ دسمبر ($60,362) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">ایتیریم (ETH)</div><div class="dv num">$1,669.72</div><div class="ds">CoinGecko سنیپ‌شاټ — ۲ دسمبر ۲۰۲۶، ۱۰:۴۱<br><span class="chgdn">▼ 1.58%</span> د ۱ دسمبر ($1,696.61) پر وړاندې</div></div>
+          <div class="dashcard"><div class="dn">پټرول — کابل</div><div class="dv num">76 افغانۍ/لیټر</div><div class="ds">Bagh-e-Bala Petroleum — ۲ دسمبر ۲۰۲۶<br><span class="chgdn">▼ 1</span> د ۲۹ نومبر لېست (77) پر وړاندې؛ له ۳۰ نومبر راهیسې بې بدلونه</div></div>
+          <div class="dashcard"><div class="dn">ډیزل — کابل</div><div class="dv num">83 افغانۍ/لیټر</div><div class="ds">Bagh-e-Bala Petroleum — ۲ دسمبر ۲۰۲۶<br><span class="chgdn">▼ 2</span> د ۲۹ نومبر لېست (85) پر وړاندې؛ له ۳۰ نومبر راهیسې بې بدلونه</div></div>
+        </div>
+        <p class="note">دا لنډیز د همدې پاڼې له برخو څخه راټول شوی دی — بشپړ جدولونه، سرچینې او د تایید حالتونه لاندې په خپلو برخو کې دي. د کابل د اتحادیې سره زر او نړیوال سپاټ جلا شاخصونه دي — مه یې ګډوئ.</p>
+      </section>
+
       <!-- ======= SARAFI ======= -->
       <section id="sarafi">
         <div class="sec-head">
@@ -249,6 +308,16 @@
           <span class="sub">هر نرخ په درې اسعارو: افغانۍ (اصلي)، ډالر او کلدارې — ۱ ډالر = ۶۷.۶۵ افغانۍ = ۲۸۶.۰۵ کلدارې</span>
           <span class="lat">Currency Rates vs AFN</span>
           <span class="tag upd"></span>
+        </div>
+        <div class="statuspanel" id="statusPanel">
+          <h3>د تایید حالت — هره برخه له خپلې اصلي نېټې سره</h3>
+          <div class="strow"><span>صرافي — سرای شهزاده + د افغانستان بانک (۲ دسمبر ۲۰۲۶)</span><span class="chip cross">کراس‌چېک شوی</span><span class="src">فیسبوک جدول ۰۵:۳۰ + sarafi.af + DAB — درې سرچینې سره پرتله شوې</span></div>
+          <div class="strow"><span>ډیجیټل کرنسي سنیپ‌شاټ (۲ دسمبر ۲۰۲۶، ۱۰:۴۱)</span><span class="chip ok">تایید شوی</span><span class="src">CoinGecko</span></div>
+          <div class="strow"><span>تېل — کابل (۲ دسمبر ۲۰۲۶)</span><span class="chip ok">تایید شوی</span><span class="src">Bagh-e-Bala Petroleum ورځنی پوسټ</span></div>
+          <div class="strow"><span>د کابل د سرو زرو اتحادیې پاڼه (۱ دسمبر ۲۰۲۶)</span><span class="chip stale">زوړ — نوی په تمه</span><span class="src">د ۲ دسمبر (۱۱ قوس) پاڼه لا نه ده خپره شوې؛ Afaaq یې معمولاً ~۱۲:۳۰ خپروي</span></div>
+          <div class="strow"><span>تومان — په یو میلیون افغانۍ</span><span class="chip conflict">د سرچینو توپیر</span><span class="src">sarafi.af: <b class="num">240</b> · د Afaaq ساحوي سروې (۱ دسمبر): ~<b class="num">220</b> — توپیر 20 افغانۍ؛ دواړه شمېرې ښودل کېږي، اوسط نه اخیستل کېږي</span></div>
+          <div class="strow"><span>کندهار · مزار شریف · غزني · کندوز</span><span class="chip none">نرخ لا نه دی ترلاسه شوی</span><span class="src">د دې ښارونو کره ورځنی نرخ په عامه سرچینه کې نشته — د بل ښار نرخ دلته نه اچول کېږي</span></div>
+          <p class="note" style="margin-bottom:0">حالتونه: <b>تایید شوی</b> = له اصلي سرچینې څخه په خپله نېټه اخیستل شوی · <b>کراس‌چېک شوی</b> = دوه یا ډېرې خپلواکې سرچینې سره پرتله شوې · <b>زوړ</b> = وروستی کره ثبت پخوانی دی او په خپله نېټه ښودل کېږي · <b>د سرچینو توپیر</b> = دواړه اصلي شمېرې ښودل کېږي · <b>نه دی ترلاسه شوی</b> = هېڅ کره شمېره نشته، اټکل نه کېږي.</p>
         </div>
 
         <div class="tablewrap">
@@ -338,6 +407,8 @@
           <span class="sub">پرون او وړمه ورځ بازار څنګه و؟ هره شمېره له خپلې سرچینې سره</span>
           <span class="lat">Rate History</span>
         </div>
+        <input class="histsearch" id="histSearch" type="search" placeholder="په تاریخچه کې لټون — نېټه ولیکئ، لکه: ۲ دسمبر یا 26 نومبر" aria-label="په تاریخچه کې لټون" />
+        <p class="searchnone" id="histNone" hidden>په دې نېټه ثبت نشته — یوازې هغه ورځې ښودل کېږي چې کره ثبت لري.</p>
         <div class="tablewrap">
           <table>
             <thead><tr><th>نېټه</th><th>ډالر / افغانۍ</th><th>سره زر (اونس)</th><th>بټکوین</th><th>یادونه</th></tr></thead>
@@ -345,6 +416,23 @@
           </table>
         </div>
         <p class="note">تاریخچه هره ورځ د نن ورځې له کره نرخونو سره تازه کېږي، تر څو د بازار لوری (پورته که ښکته) په خپلو سترګو وګورئ. کومه ورځ چې کره شمېره نه وي، هلته «—» لیکل شوی — اټکلي شمېره نه اچول کېږي.</p>
+      </section>
+
+      <!-- ======= CHARTS (Phase 9) ======= -->
+      <section id="chartsec">
+        <div class="sec-head">
+          <h2>ګرافونه — له کره تاریخچې څخه</h2>
+          <span class="sub">یوازې هغه لړۍ ښودل کېږي چې کره ورځني ثبتونه لري</span>
+          <span class="lat">Charts · from history.json</span>
+        </div>
+        <div class="chartbox"><h3>ډالر / افغانۍ — sarafi.af لړۍ (۲۰ نومبر – ۲ دسمبر ۲۰۲۶)</h3><div id="chartUsd"></div><p class="src">سرچینه: sarafi.af — ۸ کره ورځني ثبتونه. یوه سرچینه، یوه لړۍ؛ د نورو سرچینو شمېرې پکې نه ګډېږي.</p></div>
+        <div class="chartbox"><h3>د سرو زرو نړیوال سپاټ ($/اونس) — (۲۰ نومبر – ۲ دسمبر ۲۰۲۶)</h3><div id="chartGold"></div><p class="src">سرچینه: sarafi.af metals فیډ — ۱۲ ثبتونه؛ د ۲۹ نومبر شمېره د فیډ زړه شمېره وه (stale) او په تاریخچه کې همداسې نښه شوې ده. دا نړیوال حواله نرخ دی، د کابل د اتحادیې نرخ نه دی.</p></div>
+        <div class="card">
+          <h3>پرتله کول</h3>
+          <p><b>اونیزه پرتله (هم‌سرچینه — د سرای شهزاده فیسبوک جدول، پلورل):</b> ۲۶ نومبر <span class="num">66.90</span> → ۲ دسمبر <span class="num">67.65</span> افغانۍ — بدلون <span class="num">+0.75 (+1.12%)</span>.</p>
+          <p><b>میاشتنۍ پرتله:</b> لا نشته — منظم تاریخچه د ۲۰۲۶ کال د نومبر له ۲۰مې پیل شوې (۱۳ ورځې ثبتونه)؛ چې ۳۰ ورځې پوره شي، میاشتنۍ پرتله به له همدې کره ثبتونو څخه جوړه شي. اټکلي شمېرې نه اچول کېږي.</p>
+          <p class="src">بشپړ جوړښتي تاریخچه: <span class="en">history.json</span> — ۷۵ کره ثبتونه (۲۰ نومبر – ۲ دسمبر ۲۰۲۶)، هر یو له سرچینې، نېټې او د تایید له حالت سره. هره ورځ ورپسې نوي ثبتونه زیاتېږي؛ پخواني ثبتونه هېڅکله نه بدلېږي.</p>
+        </div>
       </section>
 
       <!-- ======= CONVERTER ======= -->
@@ -394,7 +482,7 @@
             <button type="button" class="chipbtn" data-amt="1000000">۱ میلیون — <span class="num">1,000,000</span></button>
           </div>
           <button type="button" id="swap" style="margin-top:12px;padding:6px 22px;border-radius:999px;border:1px solid var(--gold2);background:var(--goldsoft);color:var(--ink);font:inherit;font-weight:800;cursor:pointer">⇄ اسعار سره بدل کړئ</button>
-          <p class="note">اصلي جوړې: افغانۍ ⇄ ډالر، افغانۍ ⇄ کلدارې، ډالر ⇄ کلدارې. حساب په دې نرخونو کېږي: ډالر <span class="num">67.65</span> افغانۍ، ۱ ډالر = <span class="num">286.05</span> کلدارې، کلداره <span class="num">0.2365</span> افغانۍ، یورو <span class="num">73.60</span>، درهم <span class="num">18.40</span> افغانۍ (د سرای شهزاده فیسبوک جدول، ۲ دسمبر ۲۰۲۶؛ sarafi.af: ۲ دسمبر ۲۰۲۶؛ DAB: ۲ دسمبر ۲۰۲۶). <b>تومان په میلیون حسابېږي:</b> ۱ میلیون تومان = <span class="num">240</span> افغانۍ (sarafi.af، ۲ دسمبر ۲۰۲۶ — په ۱۰۰۰ تومان 0.24؛ کراس‌چېک: د Afaaq سروې، ۱ دسمبر ≈ 220) — د تومان لپاره مقدار په زرونو، لکونو یا میلیونونو ولیکئ، پایله به هم په میلیون/لک درته وښودل شي، نه په کوچني اعشاري شمېره.</p>
+          <p class="note">اصلي جوړې: افغانۍ ⇄ ډالر، افغانۍ ⇄ کلدارې، ډالر ⇄ کلدارې. حساب په دې نرخونو کېږي: ډالر <span class="num">67.65</span> افغانۍ، ۱ ډالر = <span class="num">286.05</span> کلدارې، کلداره <span class="num">0.2365</span> افغانۍ، یورو <span class="num">73.60</span>، درهم <span class="num">18.40</span> افغانۍ (د سرای شهزاده فیسبوک جدول، ۲ دسمبر ۲۰۲۶؛ sarafi.af: ۲ دسمبر ۲۰۲۶؛ DAB: ۲ دسمبر ۲۰۲۶). <b>تومان په میلیون حسابېږي:</b> ۱ میلیون تومان = <span class="num">240</span> افغانۍ (sarafi.af، ۲ دسمبر ۲۰۲۶ — په ۱۰۰۰ تومان 0.24؛ کراس‌چېک: د Afaaq سروې، ۱ دسمبر ≈ 220) — د تومان لپاره مقدار په زرونو، لکونو یا میلیونونو ولیکئ، پایله به هم په میلیون/لک درته وښودل شي، نه په کوچني اعشاري شمېره. · سرچینه: د سرای شهزاده جدول (۲ دسمبر ۲۰۲۶) او sarafi.af — همدا نېټه د دې حساب بنسټ دی. <b>دا حساب یوازې د لارښود (indicative) لپاره دی</b> — په بازار کې اصلي معامله د هماغه وخت په کره نرخ کېږي او له صراف څخه صراف ته لږ توپیر لري.</p>
         </div>
         <div class="adslot">Advertisement — د اعلاناتو ځای</div>
       </section>
@@ -515,7 +603,38 @@
         </div>
       </section>
 
-      <!-- ======= FUEL ======= -->
+      
+      <!-- ======= GOLD CALC + WEIGHT CONVERTER (Phase 6) ======= -->
+      <section id="goldcalc">
+        <div class="sec-head">
+          <h2>د سرو زرو حسابونکی او د وزن بدلونکی</h2>
+          <span class="sub">حساب له نړیوال سپاټ څخه — د کابل د اتحادیې رسمي نرخ نه دی</span>
+          <span class="lat">Gold Calculator · Weight Converter</span>
+        </div>
+        <div class="card">
+          <h3>د سرو زرو حسابونکی (سپاټ-حساب)</h3>
+          <div class="calcgrid">
+            <div><label for="gcKarat">قیراط</label><select id="gcKarat"><option value="1">۲۴ قیراط (999)</option><option value="0.916">۲۲ قیراط (916)</option><option value="0.875" selected>۲۱ قیراط (875)</option><option value="0.75">۱۸ قیراط (750)</option><option value="0.585">۱۴ قیراط (585)</option></select></div>
+            <div><label for="gcWeight">وزن</label><input id="gcWeight" type="number" inputmode="decimal" value="1" min="0" /></div>
+            <div><label for="gcUnit">واحد</label><select id="gcUnit"><option value="1">ګرام</option><option value="4.6">مثقال (4.6 ګرام)</option><option value="11.6638">توله (11.6638 ګرام)</option><option value="31.1035">ټرای اونس (31.1035 ګرام)</option></select></div>
+            <div><label for="gcCur">اسعار</label><select id="gcCur"><option value="AFN">افغانۍ</option><option value="USD">ډالر</option><option value="PKR">کلدارې</option></select></div>
+          </div>
+          <div class="calcres num" id="gcOut">—</div>
+          <p class="note">بنـسټ: نړیوال سپاټ <span class="num">$3,601.05</span>/اونس (sarafi.af metals، ۲ دسمبر ۲۰۲۶)؛ ۱ ډالر = <span class="num">67.65</span> افغانۍ = <span class="num">286.05</span> کلدارې (د سرای شهزاده پلورل، ۲ دسمبر). دا د خام فلز حساب دی — د کابل د اتحادیې نرخ (چې کاریګري پکې شامله وي) په پورته برخه کې جلا ښودل شوی دی؛ دواړه مه ګډوئ.</p>
+        </div>
+        <div class="card" style="margin-top:12px">
+          <h3>د وزن بدلونکی</h3>
+          <div class="calcgrid">
+            <div><label for="wcVal">مقدار</label><input id="wcVal" type="number" inputmode="decimal" value="1" min="0" /></div>
+            <div><label for="wcFrom">له</label><select id="wcFrom"><option value="31.1035">ټرای اونس</option><option value="28.3495">عادي اونس</option><option value="11.6638">توله</option><option value="4.6">مثقال</option><option value="1" selected>ګرام</option><option value="0.2">قیراط (ډبرې)</option></select></div>
+            <div><label for="wcTo">ته</label><select id="wcTo"><option value="31.1035">ټرای اونس</option><option value="28.3495">عادي اونس</option><option value="11.6638" selected>توله</option><option value="4.6">مثقال</option><option value="1">ګرام</option><option value="0.2">قیراط (ډبرې)</option></select></div>
+          </div>
+          <div class="calcres num" id="wcOut">—</div>
+          <p class="note">معیارونه: ټرای اونس = 31.1035 ګرام · عادي اونس = 28.3495 ګرام · توله = 11.6638 ګرام · مثقال = 4.6 ګرام · قیراط = 0.2 ګرام.</p>
+        </div>
+      </section>
+
+<!-- ======= FUEL ======= -->
       <section id="fuel">
         <div class="sec-head">
           <h2>تېل — ډیزل او پټرول</h2>
@@ -538,6 +657,7 @@
           </div>
         </div>
         <p class="src" style="margin-top:8px">سرچینه: Bagh-e-Bala Petroleum — ورځنی نرخ، کابل (۲ دسمبر ۲۰۲۶ — ۱۱ قوس ۱۴۰۵؛ د فیسبوک ورځنی پوسټ، ۹:۲۵ سهار): پټرول <span class="num">76</span>، ډیزل <span class="num">83</span> افغانۍ/لیټر — دواړه له پرون څخه بې بدلونه دي. کراس‌چېک: sarafi.af ډالر <span class="num">67.55</span> (۲ دسمبر ۲۰۲۶). بیې له یوه ښار څخه بل ښار او له یوه پمپ څخه بل پمپ ته لږ توپیر کولای شي.</p>
+        <p class="note">پخوانی کره لېست (Bagh-e-Bala Petroleum، ۲۹ نومبر ۲۰۲۶): پټرول <span class="num">77</span> / ډیزل <span class="num">85</span> افغانۍ/لیټر — بدلون د ۳۰ نومبر په لېست کې راغی (پټرول −۱، ډیزل −۲) او له هغه راهیسې بې بدلونه دی. د نورو ښارونو نرخونه جلا دي او دلته نه اټکل کېږي.</p>
       </section>
 
       <!-- ======= OUTLOOK ======= -->
@@ -1187,7 +1307,8 @@
             + '<span class="sym" style="background:'+cn.color+'">'+cn.s+'</span>'
             + '<div><div class="nm">'+cn.name+'</div>'
             + '<div class="pr num lp">'+fmtPrice(cn.p)+'</div>'
-            + '<div class="ch num lc '+(cn.c > 0 ? "up" : (cn.c < 0 ? "down" : ""))+'">'+(cn.c == null ? "۲۴ ساعته بدلون: —" : "۲۴ ساعته: " + fmtChg(cn.c))+'</div>'
+             + '<div class="ch num lc '+(cn.c > 0 ? "up" : (cn.c < 0 ? "down" : ""))+'">'+(cn.c == null ? "۲۴ ساعته بدلون: —" : "۲۴ ساعته: " + fmtChg(cn.c))+'</div>'
+            + '<div class="ch num lm" style="font-size:.76rem;opacity:.75">بازار ارزښت: — · ۲۴س حجم: — · ۷ ورځې: —</div>'
             + '</div></div>';
         }).join("");
       })();
@@ -1223,7 +1344,7 @@
           return true;
         }catch(e){ return false; }
       }
-      function applyLive(sym, price, chg){
+      function applyLive(sym, price, chg, extra){
         if(price != null) seenPrices[sym] = { p: price, c: (chg != null ? chg : (seenPrices[sym] ? seenPrices[sym].c : null)) };
         var card = document.querySelector('[data-live="'+sym+'"]');
         if(!card) return;
@@ -1232,6 +1353,11 @@
         if(lc && chg != null){
           lc.textContent = "۲۴ ساعته: " + fmtChg(chg);
           lc.className = "ch num lc " + (chg > 0 ? "up" : (chg < 0 ? "down" : ""));
+        }
+        var lm = card.querySelector(".lm");
+        if(lm && extra){
+          function big(x){ if(x == null) return "—"; if(x >= 1e9) return "$" + (x/1e9).toFixed(2) + "B"; if(x >= 1e6) return "$" + (x/1e6).toFixed(1) + "M"; return "$" + Math.round(x).toLocaleString("en-US"); }
+          lm.textContent = "بازار ارزښت: " + big(extra.mc) + " · ۲۴س حجم: " + big(extra.vol) + " · ۷ ورځې: " + (extra.c7 == null ? "—" : fmtChg(extra.c7));
         }
       }
       function kabulTime(){
@@ -1252,7 +1378,7 @@
       // Primary: CoinGecko /coins/markets — one call, all 21 coins, CORS enabled.
       function fetchCoinGecko(){
         var ids = LIVE_COINS.map(function(cn){ return cn.cg; }).join(",");
-        var url = "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=" + ids + "&price_change_percentage=24h";
+        var url = "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=" + ids + "&price_change_percentage=24h,7d";
         return fetch(url).then(function(r){
           if(!r.ok) throw new Error("http " + r.status);
           return r.json();
@@ -1266,7 +1392,7 @@
             if(row && row.current_price != null){
               var chg = (row.price_change_percentage_24h_in_currency != null)
                 ? row.price_change_percentage_24h_in_currency : row.price_change_percentage_24h;
-              applyLive(cn.s, row.current_price, chg);
+              applyLive(cn.s, row.current_price, chg, { mc: row.market_cap, vol: row.total_volume, c7: (row.price_change_percentage_7d_in_currency != null ? row.price_change_percentage_7d_in_currency : null) });
               got++;
             }
           });
@@ -1343,10 +1469,11 @@
 
       // ---------- Pages: one section-group shown at a time, top-to-bottom ----------
       var PAGES = [
-        {key:"sarafi",  ids:["sarafi","cities","history","converter"]},
+        {key:"sarafi",  ids:["dashboard","sarafi","cities","converter"]},
+        {key:"history", ids:["history","chartsec"]},
         {key:"crypto",  ids:["crypto"]},
         {key:"coins",   ids:["coin-info"]},
-        {key:"metals",  ids:["metals","weights"]},
+        {key:"metals",  ids:["metals","weights","goldcalc"]},
         {key:"fuel",    ids:["fuel"]},
         {key:"outlook", ids:["outlook","currency-value"]},
         {key:"sources", ids:["sources"]},
@@ -1617,5 +1744,89 @@
         });
       })();
     </script>
-  </body>
+  
+<script>
+/* ===== Phases 1-12 enhancement layer (2026-12-03) ===== */
+var HIST_RECORDS = [{"date":"2026-11-20","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":65.11,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-20","market":"Digital currency (international reference)","item":"BTC/USD","value":59326,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-20","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.05,"source":"Sarai Shahzada (sarafi.af)","verification":"verified"},{"date":"2026-11-20","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3527.53,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-21","market":"Digital currency (international reference)","item":"BTC/USD","value":60114,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-21","market":"Kabul fuel market","item":"Diesel","value":86,"source":"Kabul market report (via Pajhwok/Afaaq market reports)","verification":"verified"},{"date":"2026-11-21","market":"Kabul fuel market","item":"Petrol","value":78,"source":"Kabul market report (via Pajhwok/Afaaq market reports)","verification":"verified"},{"date":"2026-11-21","market":"Kabul gold market (union)","item":"Gold 21K","value":7390,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-21","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.05,"source":"Sarai Shahzada (sarafi.af)","verification":"verified"},{"date":"2026-11-22","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.2395,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-22","market":"Digital currency (international reference)","item":"BTC/USD","value":59012,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-22","market":"Kabul gold market (union)","item":"Gold 21K","value":7390,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-22","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.24,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-11-22","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3538.0,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-23","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.54,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-23","market":"Digital currency (international reference)","item":"BTC/USD","value":61654,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-23","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.045,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-11-23","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3608.0,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-24","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.6567,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-24","market":"Digital currency (international reference)","item":"BTC/USD","value":60418,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-24","market":"Kabul fuel market","item":"Diesel","value":85,"source":"Kabul market fuel list","verification":"verified"},{"date":"2026-11-24","market":"Kabul fuel market","item":"Petrol","value":77,"source":"Kabul market fuel list","verification":"verified"},{"date":"2026-11-24","market":"Kabul gold market (union)","item":"Gold 21K","value":7600,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-24","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.6,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-11-24","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3624.63,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-25","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.8631,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-25","market":"Digital currency (international reference)","item":"BTC/USD","value":59073,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-25","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.8,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-11-25","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3525.93,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-26","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.991,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-26","market":"Digital currency (international reference)","item":"BTC/USD","value":60574,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-26","market":"Kabul gold market (union)","item":"Gold 21K","value":7570,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-26","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.9,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-11-26","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3579.26,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-27","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":67.0688,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-27","market":"Digital currency (international reference)","item":"BTC/USD","value":61702,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-27","market":"Kabul gold market (union)","item":"Gold 21K","value":7570,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-27","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.85,"source":"Sarai Shahzada (sarafi.af)","verification":"cross_checked"},{"date":"2026-11-27","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3645.06,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-28","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":66.8693,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-28","market":"Digital currency (international reference)","item":"BTC/USD","value":59683,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-28","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":66.9,"source":"Sarai Shahzada (sarafi.af)","verification":"cross_checked"},{"date":"2026-11-28","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3645.72,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-29","market":"Digital currency (international reference)","item":"BTC/USD","value":59520,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-29","market":"Kabul fuel market","item":"Diesel","value":85,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-11-29","market":"Kabul fuel market","item":"Petrol","value":77,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-11-29","market":"Kabul gold market (union)","item":"Gold 21K","value":7680,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-29","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":67.1,"source":"Sarai Shahzada (sarafi.af)","verification":"verified"},{"date":"2026-11-29","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3645.72,"source":"sarafi.af metals feed","verification":"stale"},{"date":"2026-11-30","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":67.5405,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-11-30","market":"Digital currency (international reference)","item":"BTC/USD","value":60015,"source":"CoinGecko","verification":"verified"},{"date":"2026-11-30","market":"Kabul fuel market","item":"Diesel","value":83,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-11-30","market":"Kabul fuel market","item":"Petrol","value":76,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-11-30","market":"Kabul gold market (union)","item":"Gold 21K","value":7770,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-11-30","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":67.3,"source":"Sarai Shahzada (sarafi.af)","verification":"cross_checked"},{"date":"2026-11-30","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3663.36,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-11-30","market":"World spot (international reference)","item":"Silver spot XAG/USD","value":44.366,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-12-01","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":67.9375,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-12-01","market":"Digital currency (international reference)","item":"BTC/USD","value":60362,"source":"CoinGecko","verification":"verified"},{"date":"2026-12-01","market":"Kabul fuel market","item":"Diesel","value":83,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-12-01","market":"Kabul fuel market","item":"Petrol","value":76,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-12-01","market":"Kabul gold market (union)","item":"Gold 21K","value":7740,"source":"Kabul Goldsmiths Union sheet (via Afaaq)","verification":"verified"},{"date":"2026-12-01","market":"Sarai Shahzada, Kabul","item":"Toman per 1,000,000","value":220,"source":"Afaaq field survey","verification":"source_conflict"},{"date":"2026-12-01","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":67.85,"source":"Sarai Shahzada (sarafi.af)","verification":"cross_checked"},{"date":"2026-12-01","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3624.81,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-12-01","market":"World spot (international reference)","item":"Silver spot XAG/USD","value":43.346,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-12-02","market":"Da Afghanistan Bank (official)","item":"USD/AFN cash","value":67.708,"source":"Da Afghanistan Bank (DAB)","verification":"verified"},{"date":"2026-12-02","market":"Digital currency (international reference)","item":"BTC/USD","value":59887,"source":"CoinGecko","verification":"verified"},{"date":"2026-12-02","market":"Kabul fuel market","item":"Diesel","value":83,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-12-02","market":"Kabul fuel market","item":"Petrol","value":76,"source":"Bagh-e-Bala Petroleum (Kabul, Facebook daily post)","verification":"verified"},{"date":"2026-12-02","market":"Sarai Shahzada, Kabul","item":"Toman per 1,000,000","value":240,"source":"Sarai Shahzada (sarafi.af)","verification":"source_conflict"},{"date":"2026-12-02","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":67.55,"source":"Sarai Shahzada (sarafi.af)","verification":"cross_checked"},{"date":"2026-12-02","market":"Sarai Shahzada, Kabul","item":"USD/AFN","value":67.65,"source":"Sarai Shahzada — official Facebook page","verification":"cross_checked"},{"date":"2026-12-02","market":"World spot (international reference)","item":"Gold spot XAU/USD","value":3601.05,"source":"sarafi.af metals feed","verification":"verified"},{"date":"2026-12-02","market":"World spot (international reference)","item":"Silver spot XAG/USD","value":43.144,"source":"sarafi.af metals feed","verification":"verified"}];
+function histSeries(item, source){
+  return HIST_RECORDS.filter(function(r){ return r.item === item && r.source === source; })
+    .sort(function(a,b){ return a.date < b.date ? -1 : 1; });
+}
+function drawChart(elId, pts, color, fmt){
+  var el = document.getElementById(elId); if(!el || pts.length < 2) { if(el) el.innerHTML = '<p class="note">لا کافي ثبتونه نشته.</p>'; return; }
+  var vals = pts.map(function(p){ return p.value; });
+  var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
+  var pad = (max - min) * 0.15 || 1; min -= pad; max += pad;
+  var W = 640, H = 180, L = 56, R = 10, T = 12, B = 26;
+  function X(i){ return L + (W - L - R) * i / (pts.length - 1); }
+  function Y(v){ return T + (H - T - B) * (1 - (v - min) / (max - min)); }
+  var d = pts.map(function(p, i){ return (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(p.value).toFixed(1); }).join(' ');
+  var dots = pts.map(function(p, i){ return '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.value).toFixed(1) + '" r="3" fill="' + color + '"><title>' + p.date + ': ' + fmt(p.value) + '</title></circle>'; }).join('');
+  var labels = pts.map(function(p, i){ return '<text x="' + X(i).toFixed(1) + '" y="' + (H - 6) + '" font-size="9" text-anchor="middle" fill="#888">' + p.date.slice(5) + '</text>'; }).join('');
+  el.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="chart">'
+    + '<text x="2" y="' + (Y(Math.max.apply(null, vals)) + 3) + '" font-size="9" fill="#888">' + fmt(Math.max.apply(null, vals)) + '</text>'
+    + '<text x="2" y="' + (Y(Math.min.apply(null, vals)) + 3) + '" font-size="9" fill="#888">' + fmt(Math.min.apply(null, vals)) + '</text>'
+    + '<path d="' + d + '" fill="none" stroke="' + color + '" stroke-width="2"/>' + dots + labels + '</svg>';
+}
+(function(){
+  // try the published history.json first; fall back to the embedded copy (offline / preview)
+  function go(){
+    drawChart('chartUsd', histSeries('USD/AFN', 'Sarai Shahzada (sarafi.af)'), '#c9a227', function(v){ return v.toFixed(2); });
+    drawChart('chartGold', histSeries('Gold spot XAU/USD', 'sarafi.af metals feed'), '#8a6d1f', function(v){ return '$' + v.toLocaleString('en-US'); });
+  }
+  if (window.fetch) {
+    fetch('history.json').then(function(r){ if(!r.ok) throw 0; return r.json(); })
+      .then(function(d){ if(d && d.records && d.records.length) HIST_RECORDS = d.records; go(); })
+      .catch(function(){ go(); });
+  } else go();
+})();
+/* history date search — filters the existing verified history table */
+(function(){
+  var inp = document.getElementById('histSearch'); if(!inp) return;
+  inp.addEventListener('input', function(){
+    var q = inp.value.trim();
+    var rows = document.querySelectorAll('#histBody tr'); var shown = 0;
+    rows.forEach(function(tr){ var hit = !q || tr.textContent.indexOf(q) >= 0; tr.style.display = hit ? '' : 'none'; if(hit) shown++; });
+    var none = document.getElementById('histNone'); if(none) none.hidden = shown > 0;
+  });
+})();
+/* Phase 4: per-city verification chips (from the actual rendered state) */
+(function(){
+  var wrap = document.getElementById('cityTables'); if(!wrap) return;
+  wrap.querySelectorAll('h3').forEach(function(h){
+    var tag = h.nextElementSibling;            // .tag span
+    var body = tag ? tag.nextElementSibling : null;  // awaiting card OR table wrap
+    var isAwait = !!(body && body.textContent.indexOf('لا نه دی ترلاسه شوی') >= 0);
+    var chip = document.createElement('span');
+    chip.className = isAwait ? 'chip none' : 'chip ok';
+    chip.textContent = isAwait ? 'نرخ لا نه دی ترلاسه شوی' : 'تایید شوی — سرچینه په جدول کې';
+    chip.style.marginInlineStart = '8px';
+    h.appendChild(chip);
+  });
+})();
+/* Phase 6: gold calculator (spot-based) + weight converter */
+(function(){
+  var SPOT = 3601.05, USD_AFN = 67.65, USD_PKR = 286.05, TROY = 31.1035;
+  function fmt(x){ return Math.round(x).toLocaleString('en-US'); }
+  function goldCalc(){
+    var k = parseFloat(document.getElementById('gcKarat').value), w = parseFloat(document.getElementById('gcWeight').value) || 0,
+        u = parseFloat(document.getElementById('gcUnit').value), cur = document.getElementById('gcCur').value;
+    var grams = w * u, usd = SPOT / TROY * k * grams;
+    var out = cur === 'AFN' ? fmt(usd * USD_AFN) + ' افغانۍ' : cur === 'PKR' ? fmt(usd * USD_PKR) + ' کلدارې' : '$' + usd.toLocaleString('en-US', {maximumFractionDigits: 2});
+    document.getElementById('gcOut').textContent = out;
+  }
+  function weightConv(){
+    var v = parseFloat(document.getElementById('wcVal').value) || 0,
+        f = parseFloat(document.getElementById('wcFrom').value), t = parseFloat(document.getElementById('wcTo').value);
+    var res = v * f / t;
+    document.getElementById('wcOut').textContent = res.toLocaleString('en-US', {maximumFractionDigits: 4});
+  }
+  ['gcKarat','gcWeight','gcUnit','gcCur'].forEach(function(id){ var e = document.getElementById(id); if(e){ e.addEventListener('input', goldCalc); e.addEventListener('change', goldCalc); } });
+  ['wcVal','wcFrom','wcTo'].forEach(function(id){ var e = document.getElementById(id); if(e){ e.addEventListener('input', weightConv); e.addEventListener('change', weightConv); } });
+  if(document.getElementById('gcOut')) goldCalc();
+  if(document.getElementById('wcOut')) weightConv();
+})();
+</script>
+
+</body>
 </html>
