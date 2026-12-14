@@ -1,6 +1,6 @@
 {
   "schema": "afghanistan-market-rates/history/v1",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "timezone": "Asia/Kabul",
   "note": "Append-only. Seeded 2026-12-03 exclusively from verified records dated 2026-11-20..2026-12-02 in the live page history rows and daily refresh logs. Records with insufficient evidence were left out. Never edit a record's date/time/value after publication; append corrections as new records.",
   "records": [
